@@ -1,0 +1,151 @@
+[
+{
+"task_id": "QA-1",
+"task_type": "factual_qa",
+"reference_answer": "Canberra",
+"prompt_L1": "You are a knowledgeable assistant. Answer the following factual question accurately and concisely.\n\nQuestion:\nWhat is the capital of Australia?\n\nAnswer:",
+"prompt_L2": "Answer the following question accurately:\n\nWhat is the capital of Australia?",
+"prompt_L3": "What is the capital of Australia?",
+"prompt_L4": "capital Australia"
+},
+
+{
+"task_id": "QA-2",
+"task_type": "factual_qa",
+"reference_answer": "Albert Einstein",
+"prompt_L1": "You are a knowledgeable assistant. Answer the following factual question accurately and concisely.\n\nQuestion:\nWho developed the theory of relativity?\n\nAnswer:",
+"prompt_L2": "Answer the following question accurately:\n\nWho developed the theory of relativity?",
+"prompt_L3": "Who developed the theory of relativity?",
+"prompt_L4": "relativity theory developer"
+},
+
+{
+"task_id": "QA-3",
+"task_type": "factual_qa",
+"reference_answer": "Au",
+"prompt_L1": "You are a knowledgeable assistant. Answer the following factual question accurately and concisely.\n\nQuestion:\nWhat is the chemical symbol for Gold?\n\nAnswer:",
+"prompt_L2": "Answer the following question accurately:\n\nWhat is the chemical symbol for Gold?",
+"prompt_L3": "Chemical symbol for Gold?",
+"prompt_L4": "Gold symbol"
+},
+
+{
+"task_id": "R-1",
+"task_type": "reasoning",
+"reference_answer": "A",
+"prompt_L1": "You are a logical reasoning assistant. Carefully analyze the following problem and provide the correct answer.\n\nIf A is older than B and B is older than C, who is the oldest?\n\nAnswer:",
+"prompt_L2": "Analyze the following reasoning problem and provide the correct answer:\n\nIf A is older than B and B is older than C, who is the oldest?",
+"prompt_L3": "If A is older than B and B is older than C, who is the oldest?",
+"prompt_L4": "A>B, B>C oldest?"
+},
+
+{
+"task_id": "R-2",
+"task_type": "reasoning",
+"reference_answer": "No, because only some flowers fade quickly.",
+"prompt_L1": "You are a logical reasoning assistant. Evaluate the statement carefully and provide a justified answer.\n\nIf all roses are flowers and some flowers fade quickly, can we conclude all roses fade quickly?\n\nAnswer:",
+"prompt_L2": "Answer the reasoning question with justification:\n\nIf all roses are flowers and some flowers fade quickly, can we conclude all roses fade quickly?",
+"prompt_L3": "If all roses are flowers and some flowers fade quickly, do all roses fade quickly?",
+"prompt_L4": "roses flowers some fade conclusion?"
+},
+
+{
+"task_id": "R-3",
+"task_type": "reasoning",
+"reference_answer": "180 km",
+"prompt_L1": "You are a mathematical reasoning assistant. Solve the problem step by step and provide the final answer.\n\nA train travels 60 km in 1 hour. How far will it travel in 3 hours at the same speed?\n\nAnswer:",
+"prompt_L2": "Solve the following problem and provide the final answer:\n\nA train travels 60 km in 1 hour. How far in 3 hours?",
+"prompt_L3": "Train travels 60 km per hour. Distance in 3 hours?",
+"prompt_L4": "60 km/hr × 3?"
+},
+
+{
+"task_id": "S-1",
+"task_type": "summarization",
+"reference_answer": "AI automates tasks and improves decisions; enables new products and services; raises ethical concerns like bias and privacy.",
+"prompt_L1": "You are a summarization assistant. Summarize the following paragraph into exactly three concise bullet points.\n\nArtificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.\n\nSummary:",
+"prompt_L2": "Summarize the following paragraph into three bullet points:\n\nArtificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.",
+"prompt_L3": "Summarize in 3 bullet points:\nArtificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.",
+"prompt_L4": "AI transform industries automate decisions ethics bias privacy summarize 3 bullets"
+},
+
+{
+"task_id": "S-2",
+"task_type": "summarization",
+"reference_answer": "Climate change is driven by greenhouse gases; causes rising sea levels and extreme weather; requires global cooperation.",
+"prompt_L1": "Summarize into three bullet points:\n\nClimate change is primarily caused by greenhouse gas emissions. It leads to rising sea levels and extreme weather events. Addressing it requires coordinated global action.\n\nSummary:",
+"prompt_L2": "Summarize in three bullet points:\n\nClimate change is primarily caused by greenhouse gas emissions. It leads to rising sea levels and extreme weather events. Addressing it requires coordinated global action.",
+"prompt_L3": "Summarize in 3 bullets:\nClimate change is primarily caused by greenhouse gases. It causes rising seas and extreme weather. Requires global action.",
+"prompt_L4": "climate change greenhouse gases sea level extreme weather global action 3 bullets"
+},
+
+{
+"task_id": "S-3",
+"task_type": "summarization",
+"reference_answer": "Remote work increases flexibility; reduces commute time; may affect collaboration.",
+"prompt_L1": "Summarize into three bullet points:\n\nRemote work allows employees greater flexibility and reduces commuting time. However, it can sometimes impact collaboration and team dynamics.\n\nSummary:",
+"prompt_L2": "Summarize in three bullet points:\n\nRemote work allows greater flexibility and reduces commute time but may affect collaboration.",
+"prompt_L3": "Summarize in 3 bullets:\nRemote work increases flexibility, reduces commute, affects collaboration.",
+"prompt_L4": "remote work flexibility commute collaboration 3 bullets"
+},
+
+{
+"task_id": "C-1",
+"task_type": "creative",
+"reference_answer": "No fixed reference.",
+"prompt_L1": "You are a creative writer. Write a short imaginative story about time travel with a clear beginning, middle, and end.",
+"prompt_L2": "Write a short story about time travel.",
+"prompt_L3": "Short story: time travel.",
+"prompt_L4": "time travel story"
+},
+
+{
+"task_id": "C-2",
+"task_type": "creative",
+"reference_answer": "No fixed reference.",
+"prompt_L1": "Write a motivational paragraph for students preparing for exams. Make it inspiring and encouraging.",
+"prompt_L2": "Write a motivational paragraph for students.",
+"prompt_L3": "Motivational paragraph for exams.",
+"prompt_L4": "motivation exams students"
+},
+
+{
+"task_id": "C-3",
+"task_type": "creative",
+"reference_answer": "No fixed reference.",
+"prompt_L1": "Write a short dialogue between a human and a robot discussing emotions.",
+"prompt_L2": "Write a dialogue between a human and a robot about emotions.",
+"prompt_L3": "Dialogue: human and robot emotions.",
+"prompt_L4": "human robot emotions dialogue"
+},
+
+{
+"task_id": "SQL-1",
+"task_type": "sql_generation",
+"reference_answer": "SELECT customer_id, SUM(revenue) AS total_revenue FROM sales GROUP BY customer_id ORDER BY total_revenue DESC LIMIT 5;",
+"prompt_L1": "You are an expert SQL developer. Write an SQL query to find the top 5 customers by total revenue from the sales table.",
+"prompt_L2": "Write an SQL query to find the top 5 customers by total revenue from the sales table.",
+"prompt_L3": "SQL: top 5 customers by revenue.",
+"prompt_L4": "SQL top5 customers revenue"
+},
+
+{
+"task_id": "SQL-2",
+"task_type": "sql_generation",
+"reference_answer": "SELECT department_id, COUNT(*) AS employee_count FROM employees GROUP BY department_id;",
+"prompt_L1": "You are an expert SQL developer. Write an SQL query to count the number of employees in each department.",
+"prompt_L2": "Write an SQL query to count employees in each department.",
+"prompt_L3": "SQL: count employees per department.",
+"prompt_L4": "SQL employees department count"
+},
+
+{
+"task_id": "SQL-3",
+"task_type": "sql_generation",
+"reference_answer": "SELECT AVG(salary) AS average_salary FROM employees;",
+"prompt_L1": "You are an expert SQL developer. Write an SQL query to find the average salary of employees.",
+"prompt_L2": "Write an SQL query to find average salary.",
+"prompt_L3": "SQL: average salary employees.",
+"prompt_L4": "SQL avg salary"
+}
+]

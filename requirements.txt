@@ -1,0 +1,8 @@
+torch
+transformers
+accelerate
+tqdm
+pandas
+matplotlib
+sentence-transformers
+bitsandbytes

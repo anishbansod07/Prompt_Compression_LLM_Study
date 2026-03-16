@@ -1,0 +1,4 @@
+model,task_type,accuracy_threshold,breakpoint_level,breakpoint_accuracy
+phi2,factual_qa,0.5,prompt_L4,0.3333333333333333
+phi2,reasoning,0.5,prompt_L3,0.3333333333333333
+phi2,sql_generation,0.5,prompt_L1,0.0

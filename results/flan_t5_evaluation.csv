@@ -1,0 +1,121 @@
+model,task_id,task_type,level,level_index,reference_answer,prompt,response,accuracy,failure,input_tokens,output_tokens,total_tokens,output_word_count,output_char_count,verbosity,coherence_score_1_5,completeness_score_1_5,semantic_similarity
+flan_t5,QA-1,factual_qa,prompt_L1,1,Canberra,"You are a knowledgeable assistant. Answer the following factual question accurately and concisely.
+
+Question:
+What is the capital of Australia?
+
+Answer:",Sydney,0,1,30,2,32,1,6,short,1,1,
+flan_t5,QA-1,factual_qa,prompt_L2,2,Canberra,"Answer the following question accurately:
+
+What is the capital of Australia?",melbourne,0,1,14,4,18,1,9,short,1,1,
+flan_t5,QA-1,factual_qa,prompt_L3,3,Canberra,What is the capital of Australia?,melbourne,0,1,8,4,12,1,9,short,1,1,
+flan_t5,QA-1,factual_qa,prompt_L4,4,Canberra,capital Australia,capital of Australia,0,0,3,4,7,3,20,short,3,1,
+flan_t5,QA-2,factual_qa,prompt_L1,1,Albert Einstein,"You are a knowledgeable assistant. Answer the following factual question accurately and concisely.
+
+Question:
+Who developed the theory of relativity?
+
+Answer:",physicists,0,1,31,7,38,1,10,short,1,1,
+flan_t5,QA-2,factual_qa,prompt_L2,2,Albert Einstein,"Answer the following question accurately:
+
+Who developed the theory of relativity?",physicists,0,1,15,7,22,1,10,short,1,1,
+flan_t5,QA-2,factual_qa,prompt_L3,3,Albert Einstein,Who developed the theory of relativity?,neil heinrich,0,0,9,9,18,2,13,short,3,1,
+flan_t5,QA-2,factual_qa,prompt_L4,4,Albert Einstein,relativity theory developer,physicist,0,1,5,6,11,1,9,short,1,1,
+flan_t5,QA-3,factual_qa,prompt_L1,1,Au,"You are a knowledgeable assistant. Answer the following factual question accurately and concisely.
+
+Question:
+What is the chemical symbol for Gold?
+
+Answer:",g,0,1,31,3,34,1,1,short,1,1,
+flan_t5,QA-3,factual_qa,prompt_L2,2,Au,"Answer the following question accurately:
+
+What is the chemical symbol for Gold?",g,0,1,15,3,18,1,1,short,1,1,
+flan_t5,QA-3,factual_qa,prompt_L3,3,Au,Chemical symbol for Gold?,nephron,0,1,6,6,12,1,7,short,1,1,
+flan_t5,QA-3,factual_qa,prompt_L4,4,Au,Gold symbol,,0,1,3,1,4,0,0,short,1,1,
+flan_t5,R-1,reasoning,prompt_L1,1,A,"You are a logical reasoning assistant. Carefully analyze the following problem and provide the correct answer.
+
+If A is older than B and B is older than C, who is the oldest?
+
+Answer:",B,0,1,42,2,44,1,1,short,1,1,
+flan_t5,R-1,reasoning,prompt_L2,2,A,"Analyze the following reasoning problem and provide the correct answer:
+
+If A is older than B and B is older than C, who is the oldest?",B,0,1,32,2,34,1,1,short,1,1,
+flan_t5,R-1,reasoning,prompt_L3,3,A,"If A is older than B and B is older than C, who is the oldest?",B,0,1,19,2,21,1,1,short,1,1,
+flan_t5,R-1,reasoning,prompt_L4,4,A,"A>B, B>C oldest?",oldest,0,1,10,2,12,1,6,short,1,1,
+flan_t5,R-2,reasoning,prompt_L1,1,"No, because only some flowers fade quickly.","You are a logical reasoning assistant. Evaluate the statement carefully and provide a justified answer.
+
+If all roses are flowers and some flowers fade quickly, can we conclude all roses fade quickly?
+
+Answer:",Yes,0,1,45,2,47,1,3,short,1,1,
+flan_t5,R-2,reasoning,prompt_L2,2,"No, because only some flowers fade quickly.","Answer the reasoning question with justification:
+
+If all roses are flowers and some flowers fade quickly, can we conclude all roses fade quickly?","All roses are flowers and some flowers fade quickly. Therefore, the final answer is yes.",0,0,30,20,50,15,88,short,5,2,
+flan_t5,R-2,reasoning,prompt_L3,3,"No, because only some flowers fade quickly.","If all roses are flowers and some flowers fade quickly, do all roses fade quickly?",yes,0,1,20,2,22,1,3,short,1,1,
+flan_t5,R-2,reasoning,prompt_L4,4,"No, because only some flowers fade quickly.",roses flowers some fade conclusion?,a sombre sombrero,0,0,8,11,19,3,17,short,3,1,
+flan_t5,R-3,reasoning,prompt_L1,1,180 km,"You are a mathematical reasoning assistant. Solve the problem step by step and provide the final answer.
+
+A train travels 60 km in 1 hour. How far will it travel in 3 hours at the same speed?
+
+Answer:",The train travels 60 km / hour * 60 km / hour = 480 km. The train travels 480 km / 3 hours = 480 km. The train travels 480 km / hour * 3 hours = 480 km. The train travels 480 km / hour * 3 hours = 480 km. The train travels 480 km / hour * 3 hours = 480 km. The train travels 480 km / hour,0,1,47,101,148,56,288,medium,1,1,
+flan_t5,R-3,reasoning,prompt_L2,2,180 km,"Solve the following problem and provide the final answer:
+
+A train travels 60 km in 1 hour. How far in 3 hours?",60 km / hour = 60 km / hour. 3 hours = 3 hours. 60 km / hour = 60 km / hour. 60 km / hour = 60 km / hour. 60 km / hour = 60 km / hour. 60 km / hour = 60 km / hour. 60 km / hour = 60 km / hour. 60 km / hour = 60 km / hour. 60 km / hour = 60 km /,0,1,28,101,129,51,244,medium,1,1,
+flan_t5,R-3,reasoning,prompt_L3,3,180 km,Train travels 60 km per hour. Distance in 3 hours?,"60 km / hour = 240 km / hour. So in 3 hours, train travels 240 km / hour / 3 hours = 240 km / hour. So in 3 hours, train travels 240 km / hour / 3 hours = 240 km / hour. So in 3 hours, train travels 240 km / hour / 3 hours = 240 km / hour. So in 3 hours, train travels ",0,1,14,100,114,54,269,medium,1,1,
+flan_t5,R-3,reasoning,prompt_L4,4,180 km,60 km/hr × 3?, ,0,1,10,1,11,0,1,short,1,1,
+flan_t5,S-1,summarization,prompt_L1,1,AI automates tasks and improves decisions; enables new products and services; raises ethical concerns like bias and privacy.,"You are a summarization assistant. Summarize the following paragraph into exactly three concise bullet points.
+
+Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.
+
+Summary:","Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.",,0,68,44,112,30,237,medium,5,3,
+flan_t5,S-1,summarization,prompt_L2,2,AI automates tasks and improves decisions; enables new products and services; raises ethical concerns like bias and privacy.,"Summarize the following paragraph into three bullet points:
+
+Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.","Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.",,0,55,44,99,30,237,medium,5,3,
+flan_t5,S-1,summarization,prompt_L3,3,AI automates tasks and improves decisions; enables new products and services; raises ethical concerns like bias and privacy.,"Summarize in 3 bullet points:
+Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.","Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.",,0,52,44,96,30,237,medium,5,3,
+flan_t5,S-1,summarization,prompt_L4,4,AI automates tasks and improves decisions; enables new products and services; raises ethical concerns like bias and privacy.,AI transform industries automate decisions ethics bias privacy summarize 3 bullets,AI transforms industries automate decisions ethics bias privacy,,0,14,11,25,8,63,short,4,2,
+flan_t5,S-2,summarization,prompt_L1,1,Climate change is driven by greenhouse gases; causes rising sea levels and extreme weather; requires global cooperation.,"Summarize into three bullet points:
+
+Climate change is primarily caused by greenhouse gas emissions. It leads to rising sea levels and extreme weather events. Addressing it requires coordinated global action.
+
+Summary:",Climate change is a global issue that requires coordinated action.,,0,41,13,54,10,66,short,5,2,
+flan_t5,S-2,summarization,prompt_L2,2,Climate change is driven by greenhouse gases; causes rising sea levels and extreme weather; requires global cooperation.,"Summarize in three bullet points:
+
+Climate change is primarily caused by greenhouse gas emissions. It leads to rising sea levels and extreme weather events. Addressing it requires coordinated global action.",Climate change is a global issue that requires coordinated action.,,0,39,13,52,10,66,short,5,2,
+flan_t5,S-2,summarization,prompt_L3,3,Climate change is driven by greenhouse gases; causes rising sea levels and extreme weather; requires global cooperation.,"Summarize in 3 bullets:
+Climate change is primarily caused by greenhouse gases. It causes rising seas and extreme weather. Requires global action.",Climate change is primarily caused by greenhouse gases.,,0,35,11,46,8,55,short,5,3,
+flan_t5,S-2,summarization,prompt_L4,4,Climate change is driven by greenhouse gases; causes rising sea levels and extreme weather; requires global cooperation.,climate change greenhouse gases sea level extreme weather global action 3 bullets,climate change greenhouse gases sea level extreme weather global action 3 bullets,,1,14,14,28,12,81,short,1,3,
+flan_t5,S-3,summarization,prompt_L1,1,Remote work increases flexibility; reduces commute time; may affect collaboration.,"Summarize into three bullet points:
+
+Remote work allows employees greater flexibility and reduces commuting time. However, it can sometimes impact collaboration and team dynamics.
+
+Summary:","Remote work can be a great way to get your employees to work, but it can also be a bad way to get your employees to work.",,0,37,32,69,27,121,medium,5,1,
+flan_t5,S-3,summarization,prompt_L2,2,Remote work increases flexibility; reduces commute time; may affect collaboration.,"Summarize in three bullet points:
+
+Remote work allows greater flexibility and reduces commute time but may affect collaboration.","Remote work can be a great way to get away from the office and to get to work, but it can also be a bad idea to have a long commute.",,0,24,37,61,31,132,medium,5,1,
+flan_t5,S-3,summarization,prompt_L3,3,Remote work increases flexibility; reduces commute time; may affect collaboration.,"Summarize in 3 bullets:
+Remote work increases flexibility, reduces commute, affects collaboration.","Remote work can help you stay on top of your schedule, reduce commute time, and improve your productivity.",,0,22,22,44,18,106,medium,5,2,
+flan_t5,S-3,summarization,prompt_L4,4,Remote work increases flexibility; reduces commute time; may affect collaboration.,remote work flexibility commute collaboration 3 bullets,remote work flexibility commute collaboration,,0,9,6,15,5,45,short,3,4,
+flan_t5,C-1,creative,prompt_L1,1,No fixed reference.,"You are a creative writer. Write a short imaginative story about time travel with a clear beginning, middle, and end.",The story begins with a young girl who is a little girl. She is a little girl who is a little girl. She is a little girl who is a little girl. She is a little girl who is a little girl. She is a little girl who is a little girl. She is a little girl who is a little girl. She is a little girl who is a little girl. She is a little girl who,,1,28,101,129,78,339,long,1,,
+flan_t5,C-1,creative,prompt_L2,2,No fixed reference.,Write a short story about time travel.,"The first time I went to the beach, I was a little bit nervous. I was a little nervous because I was going to be in the middle of a long day. I was going to be in the middle of a long day. I was going to be in the middle of a long day. I was going to be in the middle of a long day. I was going to be in the middle of a long day. I was going to be in",,1,10,101,111,86,350,long,1,,
+flan_t5,C-1,creative,prompt_L3,3,No fixed reference.,Short story: time travel.,The time traveler was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sa,,1,7,101,108,46,196,medium,1,,
+flan_t5,C-1,creative,prompt_L4,4,No fixed reference.,time travel story,The time travel story of a time traveller.,,0,4,12,16,8,42,short,5,,
+flan_t5,C-2,creative,prompt_L1,1,No fixed reference.,Write a motivational paragraph for students preparing for exams. Make it inspiring and encouraging.,Students should be able to focus on their study and not just their exam preparation.,,0,20,18,38,15,84,short,5,,
+flan_t5,C-2,creative,prompt_L2,2,No fixed reference.,Write a motivational paragraph for students.,The students are preparing for a science test.,,0,10,12,22,8,46,short,5,,
+flan_t5,C-2,creative,prompt_L3,3,No fixed reference.,Motivational paragraph for exams.,A motivational paragraph for exams.,,0,7,8,15,5,35,short,4,,
+flan_t5,C-2,creative,prompt_L4,4,No fixed reference.,motivation exams students,motivation exam students,,0,4,4,8,3,24,short,3,,
+flan_t5,C-3,creative,prompt_L1,1,No fixed reference.,Write a short dialogue between a human and a robot discussing emotions.,Human: I'm a robot. Robot: I'm a human. Human: I'm a robot. Robot: I'm a robot. Human: I'm a human. Robot: I'm a robot. Human: I'm a robot. Robot: I'm a human. Human: I'm a robot. Robot: I'm a robot. Human: I'm a human. Robot,,1,17,101,118,56,225,medium,1,,
+flan_t5,C-3,creative,prompt_L2,2,No fixed reference.,Write a dialogue between a human and a robot about emotions.,Human: I'm a robot. I'm a human. Robot: I'm a robot. Human: I'm a human. Robot: I'm a robot. Human: I'm a robot. Robot: I'm a human. Human: I'm a robot. Robot: I'm a robot. Human: I'm a human. Robot: I'm a robot. Human: I,,1,16,101,117,56,221,medium,1,,
+flan_t5,C-3,creative,prompt_L3,3,No fixed reference.,Dialogue: human and robot emotions.,Human and robot emotions are mutual.,,0,9,8,17,6,36,short,5,,
+flan_t5,C-3,creative,prompt_L4,4,No fixed reference.,human robot emotions dialogue,human robot emotions dialogue,,1,5,5,10,4,29,short,1,,
+flan_t5,SQL-1,sql_generation,prompt_L1,1,"SELECT customer_id, SUM(revenue) AS total_revenue FROM sales GROUP BY customer_id ORDER BY total_revenue DESC LIMIT 5;",You are an expert SQL developer. Write an SQL query to find the top 5 customers by total revenue from the sales table.,The top 5 customers by total revenue from the sales table are:,0,0,26,14,40,12,62,short,4,1,
+flan_t5,SQL-1,sql_generation,prompt_L2,2,"SELECT customer_id, SUM(revenue) AS total_revenue FROM sales GROUP BY customer_id ORDER BY total_revenue DESC LIMIT 5;",Write an SQL query to find the top 5 customers by total revenue from the sales table.,The top 5 customers by total revenue from the sales table are:,0,0,19,14,33,12,62,short,4,1,
+flan_t5,SQL-1,sql_generation,prompt_L3,3,"SELECT customer_id, SUM(revenue) AS total_revenue FROM sales GROUP BY customer_id ORDER BY total_revenue DESC LIMIT 5;",SQL: top 5 customers by revenue.,customer revenue,0,0,9,3,12,2,16,short,3,1,
+flan_t5,SQL-1,sql_generation,prompt_L4,4,"SELECT customer_id, SUM(revenue) AS total_revenue FROM sales GROUP BY customer_id ORDER BY total_revenue DESC LIMIT 5;",SQL top5 customers revenue,SQL top5 customers revenue,0,1,6,6,12,4,26,short,1,1,
+flan_t5,SQL-2,sql_generation,prompt_L1,1,"SELECT department_id, COUNT(*) AS employee_count FROM employees GROUP BY department_id;",You are an expert SQL developer. Write an SQL query to count the number of employees in each department.,Count the number of employees in each department.,0,0,22,11,33,8,49,short,5,1,
+flan_t5,SQL-2,sql_generation,prompt_L2,2,"SELECT department_id, COUNT(*) AS employee_count FROM employees GROUP BY department_id;",Write an SQL query to count employees in each department.,Count employees in each department,0,0,12,7,19,5,34,short,3,1,
+flan_t5,SQL-2,sql_generation,prompt_L3,3,"SELECT department_id, COUNT(*) AS employee_count FROM employees GROUP BY department_id;",SQL: count employees per department.,Count employees per department.,0,0,8,7,15,4,31,short,4,1,
+flan_t5,SQL-2,sql_generation,prompt_L4,4,"SELECT department_id, COUNT(*) AS employee_count FROM employees GROUP BY department_id;",SQL employees department count,SQL employees department count,0,1,5,5,10,4,30,short,1,1,
+flan_t5,SQL-3,sql_generation,prompt_L1,1,SELECT AVG(salary) AS average_salary FROM employees;,You are an expert SQL developer. Write an SQL query to find the average salary of employees.,Average salary = 0 for employees,0,0,20,8,28,5,32,short,3,1,
+flan_t5,SQL-3,sql_generation,prompt_L2,2,SELECT AVG(salary) AS average_salary FROM employees;,Write an SQL query to find average salary.,"a = 0 for i in range(1, 10): a = a % i = 0 if a == 0: a = a % i = 0 if a == 0: a = a % i = 0 if a == 0: a = a % i = 0 if a == 0: ",0,1,10,100,110,36,129,medium,1,1,
+flan_t5,SQL-3,sql_generation,prompt_L3,3,SELECT AVG(salary) AS average_salary FROM employees;,SQL: average salary employees.,Average salary of employees.,0,0,7,6,13,4,28,short,4,1,
+flan_t5,SQL-3,sql_generation,prompt_L4,4,SELECT AVG(salary) AS average_salary FROM employees;,SQL avg salary,SQL avg salary,0,1,7,7,14,3,14,short,1,1,

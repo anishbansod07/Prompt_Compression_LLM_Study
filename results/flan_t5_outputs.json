@@ -1,0 +1,467 @@
+[
+    {
+        "task_id": "QA-1",
+        "task_type": "factual_qa",
+        "reference_answer": "Canberra",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "You are a knowledgeable assistant. Answer the following factual question accurately and concisely.\n\nQuestion:\nWhat is the capital of Australia?\n\nAnswer:",
+                "response": "Sydney",
+                "input_tokens": 30,
+                "output_tokens": 2
+            },
+            "prompt_L2": {
+                "prompt": "Answer the following question accurately:\n\nWhat is the capital of Australia?",
+                "response": "melbourne",
+                "input_tokens": 14,
+                "output_tokens": 4
+            },
+            "prompt_L3": {
+                "prompt": "What is the capital of Australia?",
+                "response": "melbourne",
+                "input_tokens": 8,
+                "output_tokens": 4
+            },
+            "prompt_L4": {
+                "prompt": "capital Australia",
+                "response": "capital of Australia",
+                "input_tokens": 3,
+                "output_tokens": 4
+            }
+        }
+    },
+    {
+        "task_id": "QA-2",
+        "task_type": "factual_qa",
+        "reference_answer": "Albert Einstein",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "You are a knowledgeable assistant. Answer the following factual question accurately and concisely.\n\nQuestion:\nWho developed the theory of relativity?\n\nAnswer:",
+                "response": "physicists",
+                "input_tokens": 31,
+                "output_tokens": 7
+            },
+            "prompt_L2": {
+                "prompt": "Answer the following question accurately:\n\nWho developed the theory of relativity?",
+                "response": "physicists",
+                "input_tokens": 15,
+                "output_tokens": 7
+            },
+            "prompt_L3": {
+                "prompt": "Who developed the theory of relativity?",
+                "response": "neil heinrich",
+                "input_tokens": 9,
+                "output_tokens": 9
+            },
+            "prompt_L4": {
+                "prompt": "relativity theory developer",
+                "response": "physicist",
+                "input_tokens": 5,
+                "output_tokens": 6
+            }
+        }
+    },
+    {
+        "task_id": "QA-3",
+        "task_type": "factual_qa",
+        "reference_answer": "Au",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "You are a knowledgeable assistant. Answer the following factual question accurately and concisely.\n\nQuestion:\nWhat is the chemical symbol for Gold?\n\nAnswer:",
+                "response": "g",
+                "input_tokens": 31,
+                "output_tokens": 3
+            },
+            "prompt_L2": {
+                "prompt": "Answer the following question accurately:\n\nWhat is the chemical symbol for Gold?",
+                "response": "g",
+                "input_tokens": 15,
+                "output_tokens": 3
+            },
+            "prompt_L3": {
+                "prompt": "Chemical symbol for Gold?",
+                "response": "nephron",
+                "input_tokens": 6,
+                "output_tokens": 6
+            },
+            "prompt_L4": {
+                "prompt": "Gold symbol",
+                "response": "",
+                "input_tokens": 3,
+                "output_tokens": 1
+            }
+        }
+    },
+    {
+        "task_id": "R-1",
+        "task_type": "reasoning",
+        "reference_answer": "A",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "You are a logical reasoning assistant. Carefully analyze the following problem and provide the correct answer.\n\nIf A is older than B and B is older than C, who is the oldest?\n\nAnswer:",
+                "response": "B",
+                "input_tokens": 42,
+                "output_tokens": 2
+            },
+            "prompt_L2": {
+                "prompt": "Analyze the following reasoning problem and provide the correct answer:\n\nIf A is older than B and B is older than C, who is the oldest?",
+                "response": "B",
+                "input_tokens": 32,
+                "output_tokens": 2
+            },
+            "prompt_L3": {
+                "prompt": "If A is older than B and B is older than C, who is the oldest?",
+                "response": "B",
+                "input_tokens": 19,
+                "output_tokens": 2
+            },
+            "prompt_L4": {
+                "prompt": "A>B, B>C oldest?",
+                "response": "oldest",
+                "input_tokens": 10,
+                "output_tokens": 2
+            }
+        }
+    },
+    {
+        "task_id": "R-2",
+        "task_type": "reasoning",
+        "reference_answer": "No, because only some flowers fade quickly.",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "You are a logical reasoning assistant. Evaluate the statement carefully and provide a justified answer.\n\nIf all roses are flowers and some flowers fade quickly, can we conclude all roses fade quickly?\n\nAnswer:",
+                "response": "Yes",
+                "input_tokens": 45,
+                "output_tokens": 2
+            },
+            "prompt_L2": {
+                "prompt": "Answer the reasoning question with justification:\n\nIf all roses are flowers and some flowers fade quickly, can we conclude all roses fade quickly?",
+                "response": "All roses are flowers and some flowers fade quickly. Therefore, the final answer is yes.",
+                "input_tokens": 30,
+                "output_tokens": 20
+            },
+            "prompt_L3": {
+                "prompt": "If all roses are flowers and some flowers fade quickly, do all roses fade quickly?",
+                "response": "yes",
+                "input_tokens": 20,
+                "output_tokens": 2
+            },
+            "prompt_L4": {
+                "prompt": "roses flowers some fade conclusion?",
+                "response": "a sombre sombrero",
+                "input_tokens": 8,
+                "output_tokens": 11
+            }
+        }
+    },
+    {
+        "task_id": "R-3",
+        "task_type": "reasoning",
+        "reference_answer": "180 km",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "You are a mathematical reasoning assistant. Solve the problem step by step and provide the final answer.\n\nA train travels 60 km in 1 hour. How far will it travel in 3 hours at the same speed?\n\nAnswer:",
+                "response": "The train travels 60 km / hour * 60 km / hour = 480 km. The train travels 480 km / 3 hours = 480 km. The train travels 480 km / hour * 3 hours = 480 km. The train travels 480 km / hour * 3 hours = 480 km. The train travels 480 km / hour * 3 hours = 480 km. The train travels 480 km / hour",
+                "input_tokens": 47,
+                "output_tokens": 101
+            },
+            "prompt_L2": {
+                "prompt": "Solve the following problem and provide the final answer:\n\nA train travels 60 km in 1 hour. How far in 3 hours?",
+                "response": "60 km / hour = 60 km / hour. 3 hours = 3 hours. 60 km / hour = 60 km / hour. 60 km / hour = 60 km / hour. 60 km / hour = 60 km / hour. 60 km / hour = 60 km / hour. 60 km / hour = 60 km / hour. 60 km / hour = 60 km / hour. 60 km / hour = 60 km /",
+                "input_tokens": 28,
+                "output_tokens": 101
+            },
+            "prompt_L3": {
+                "prompt": "Train travels 60 km per hour. Distance in 3 hours?",
+                "response": "60 km / hour = 240 km / hour. So in 3 hours, train travels 240 km / hour / 3 hours = 240 km / hour. So in 3 hours, train travels 240 km / hour / 3 hours = 240 km / hour. So in 3 hours, train travels 240 km / hour / 3 hours = 240 km / hour. So in 3 hours, train travels ",
+                "input_tokens": 14,
+                "output_tokens": 100
+            },
+            "prompt_L4": {
+                "prompt": "60 km/hr \u00d7 3?",
+                "response": " ",
+                "input_tokens": 10,
+                "output_tokens": 1
+            }
+        }
+    },
+    {
+        "task_id": "S-1",
+        "task_type": "summarization",
+        "reference_answer": "AI automates tasks and improves decisions; enables new products and services; raises ethical concerns like bias and privacy.",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "You are a summarization assistant. Summarize the following paragraph into exactly three concise bullet points.\n\nArtificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.\n\nSummary:",
+                "response": "Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.",
+                "input_tokens": 68,
+                "output_tokens": 44
+            },
+            "prompt_L2": {
+                "prompt": "Summarize the following paragraph into three bullet points:\n\nArtificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.",
+                "response": "Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.",
+                "input_tokens": 55,
+                "output_tokens": 44
+            },
+            "prompt_L3": {
+                "prompt": "Summarize in 3 bullet points:\nArtificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.",
+                "response": "Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.",
+                "input_tokens": 52,
+                "output_tokens": 44
+            },
+            "prompt_L4": {
+                "prompt": "AI transform industries automate decisions ethics bias privacy summarize 3 bullets",
+                "response": "AI transforms industries automate decisions ethics bias privacy",
+                "input_tokens": 14,
+                "output_tokens": 11
+            }
+        }
+    },
+    {
+        "task_id": "S-2",
+        "task_type": "summarization",
+        "reference_answer": "Climate change is driven by greenhouse gases; causes rising sea levels and extreme weather; requires global cooperation.",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "Summarize into three bullet points:\n\nClimate change is primarily caused by greenhouse gas emissions. It leads to rising sea levels and extreme weather events. Addressing it requires coordinated global action.\n\nSummary:",
+                "response": "Climate change is a global issue that requires coordinated action.",
+                "input_tokens": 41,
+                "output_tokens": 13
+            },
+            "prompt_L2": {
+                "prompt": "Summarize in three bullet points:\n\nClimate change is primarily caused by greenhouse gas emissions. It leads to rising sea levels and extreme weather events. Addressing it requires coordinated global action.",
+                "response": "Climate change is a global issue that requires coordinated action.",
+                "input_tokens": 39,
+                "output_tokens": 13
+            },
+            "prompt_L3": {
+                "prompt": "Summarize in 3 bullets:\nClimate change is primarily caused by greenhouse gases. It causes rising seas and extreme weather. Requires global action.",
+                "response": "Climate change is primarily caused by greenhouse gases.",
+                "input_tokens": 35,
+                "output_tokens": 11
+            },
+            "prompt_L4": {
+                "prompt": "climate change greenhouse gases sea level extreme weather global action 3 bullets",
+                "response": "climate change greenhouse gases sea level extreme weather global action 3 bullets",
+                "input_tokens": 14,
+                "output_tokens": 14
+            }
+        }
+    },
+    {
+        "task_id": "S-3",
+        "task_type": "summarization",
+        "reference_answer": "Remote work increases flexibility; reduces commute time; may affect collaboration.",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "Summarize into three bullet points:\n\nRemote work allows employees greater flexibility and reduces commuting time. However, it can sometimes impact collaboration and team dynamics.\n\nSummary:",
+                "response": "Remote work can be a great way to get your employees to work, but it can also be a bad way to get your employees to work.",
+                "input_tokens": 37,
+                "output_tokens": 32
+            },
+            "prompt_L2": {
+                "prompt": "Summarize in three bullet points:\n\nRemote work allows greater flexibility and reduces commute time but may affect collaboration.",
+                "response": "Remote work can be a great way to get away from the office and to get to work, but it can also be a bad idea to have a long commute.",
+                "input_tokens": 24,
+                "output_tokens": 37
+            },
+            "prompt_L3": {
+                "prompt": "Summarize in 3 bullets:\nRemote work increases flexibility, reduces commute, affects collaboration.",
+                "response": "Remote work can help you stay on top of your schedule, reduce commute time, and improve your productivity.",
+                "input_tokens": 22,
+                "output_tokens": 22
+            },
+            "prompt_L4": {
+                "prompt": "remote work flexibility commute collaboration 3 bullets",
+                "response": "remote work flexibility commute collaboration",
+                "input_tokens": 9,
+                "output_tokens": 6
+            }
+        }
+    },
+    {
+        "task_id": "C-1",
+        "task_type": "creative",
+        "reference_answer": "No fixed reference.",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "You are a creative writer. Write a short imaginative story about time travel with a clear beginning, middle, and end.",
+                "response": "The story begins with a young girl who is a little girl. She is a little girl who is a little girl. She is a little girl who is a little girl. She is a little girl who is a little girl. She is a little girl who is a little girl. She is a little girl who is a little girl. She is a little girl who is a little girl. She is a little girl who",
+                "input_tokens": 28,
+                "output_tokens": 101
+            },
+            "prompt_L2": {
+                "prompt": "Write a short story about time travel.",
+                "response": "The first time I went to the beach, I was a little bit nervous. I was a little nervous because I was going to be in the middle of a long day. I was going to be in the middle of a long day. I was going to be in the middle of a long day. I was going to be in the middle of a long day. I was going to be in the middle of a long day. I was going to be in",
+                "input_tokens": 10,
+                "output_tokens": 101
+            },
+            "prompt_L3": {
+                "prompt": "Short story: time travel.",
+                "response": "The time traveler was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sailor. He was a sa",
+                "input_tokens": 7,
+                "output_tokens": 101
+            },
+            "prompt_L4": {
+                "prompt": "time travel story",
+                "response": "The time travel story of a time traveller.",
+                "input_tokens": 4,
+                "output_tokens": 12
+            }
+        }
+    },
+    {
+        "task_id": "C-2",
+        "task_type": "creative",
+        "reference_answer": "No fixed reference.",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "Write a motivational paragraph for students preparing for exams. Make it inspiring and encouraging.",
+                "response": "Students should be able to focus on their study and not just their exam preparation.",
+                "input_tokens": 20,
+                "output_tokens": 18
+            },
+            "prompt_L2": {
+                "prompt": "Write a motivational paragraph for students.",
+                "response": "The students are preparing for a science test.",
+                "input_tokens": 10,
+                "output_tokens": 12
+            },
+            "prompt_L3": {
+                "prompt": "Motivational paragraph for exams.",
+                "response": "A motivational paragraph for exams.",
+                "input_tokens": 7,
+                "output_tokens": 8
+            },
+            "prompt_L4": {
+                "prompt": "motivation exams students",
+                "response": "motivation exam students",
+                "input_tokens": 4,
+                "output_tokens": 4
+            }
+        }
+    },
+    {
+        "task_id": "C-3",
+        "task_type": "creative",
+        "reference_answer": "No fixed reference.",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "Write a short dialogue between a human and a robot discussing emotions.",
+                "response": "Human: I'm a robot. Robot: I'm a human. Human: I'm a robot. Robot: I'm a robot. Human: I'm a human. Robot: I'm a robot. Human: I'm a robot. Robot: I'm a human. Human: I'm a robot. Robot: I'm a robot. Human: I'm a human. Robot",
+                "input_tokens": 17,
+                "output_tokens": 101
+            },
+            "prompt_L2": {
+                "prompt": "Write a dialogue between a human and a robot about emotions.",
+                "response": "Human: I'm a robot. I'm a human. Robot: I'm a robot. Human: I'm a human. Robot: I'm a robot. Human: I'm a robot. Robot: I'm a human. Human: I'm a robot. Robot: I'm a robot. Human: I'm a human. Robot: I'm a robot. Human: I",
+                "input_tokens": 16,
+                "output_tokens": 101
+            },
+            "prompt_L3": {
+                "prompt": "Dialogue: human and robot emotions.",
+                "response": "Human and robot emotions are mutual.",
+                "input_tokens": 9,
+                "output_tokens": 8
+            },
+            "prompt_L4": {
+                "prompt": "human robot emotions dialogue",
+                "response": "human robot emotions dialogue",
+                "input_tokens": 5,
+                "output_tokens": 5
+            }
+        }
+    },
+    {
+        "task_id": "SQL-1",
+        "task_type": "sql_generation",
+        "reference_answer": "SELECT customer_id, SUM(revenue) AS total_revenue FROM sales GROUP BY customer_id ORDER BY total_revenue DESC LIMIT 5;",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "You are an expert SQL developer. Write an SQL query to find the top 5 customers by total revenue from the sales table.",
+                "response": "The top 5 customers by total revenue from the sales table are:",
+                "input_tokens": 26,
+                "output_tokens": 14
+            },
+            "prompt_L2": {
+                "prompt": "Write an SQL query to find the top 5 customers by total revenue from the sales table.",
+                "response": "The top 5 customers by total revenue from the sales table are:",
+                "input_tokens": 19,
+                "output_tokens": 14
+            },
+            "prompt_L3": {
+                "prompt": "SQL: top 5 customers by revenue.",
+                "response": "customer revenue",
+                "input_tokens": 9,
+                "output_tokens": 3
+            },
+            "prompt_L4": {
+                "prompt": "SQL top5 customers revenue",
+                "response": "SQL top5 customers revenue",
+                "input_tokens": 6,
+                "output_tokens": 6
+            }
+        }
+    },
+    {
+        "task_id": "SQL-2",
+        "task_type": "sql_generation",
+        "reference_answer": "SELECT department_id, COUNT(*) AS employee_count FROM employees GROUP BY department_id;",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "You are an expert SQL developer. Write an SQL query to count the number of employees in each department.",
+                "response": "Count the number of employees in each department.",
+                "input_tokens": 22,
+                "output_tokens": 11
+            },
+            "prompt_L2": {
+                "prompt": "Write an SQL query to count employees in each department.",
+                "response": "Count employees in each department",
+                "input_tokens": 12,
+                "output_tokens": 7
+            },
+            "prompt_L3": {
+                "prompt": "SQL: count employees per department.",
+                "response": "Count employees per department.",
+                "input_tokens": 8,
+                "output_tokens": 7
+            },
+            "prompt_L4": {
+                "prompt": "SQL employees department count",
+                "response": "SQL employees department count",
+                "input_tokens": 5,
+                "output_tokens": 5
+            }
+        }
+    },
+    {
+        "task_id": "SQL-3",
+        "task_type": "sql_generation",
+        "reference_answer": "SELECT AVG(salary) AS average_salary FROM employees;",
+        "outputs": {
+            "prompt_L1": {
+                "prompt": "You are an expert SQL developer. Write an SQL query to find the average salary of employees.",
+                "response": "Average salary = 0 for employees",
+                "input_tokens": 20,
+                "output_tokens": 8
+            },
+            "prompt_L2": {
+                "prompt": "Write an SQL query to find average salary.",
+                "response": "a = 0 for i in range(1, 10): a = a % i = 0 if a == 0: a = a % i = 0 if a == 0: a = a % i = 0 if a == 0: a = a % i = 0 if a == 0: ",
+                "input_tokens": 10,
+                "output_tokens": 100
+            },
+            "prompt_L3": {
+                "prompt": "SQL: average salary employees.",
+                "response": "Average salary of employees.",
+                "input_tokens": 7,
+                "output_tokens": 6
+            },
+            "prompt_L4": {
+                "prompt": "SQL avg salary",
+                "response": "SQL avg salary",
+                "input_tokens": 7,
+                "output_tokens": 7
+            }
+        }
+    }
+]

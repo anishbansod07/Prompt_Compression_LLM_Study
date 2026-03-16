@@ -1,0 +1,535 @@
+model,task_id,task_type,level,level_index,reference_answer,prompt,response,accuracy,failure,input_tokens,output_tokens,total_tokens,output_word_count,output_char_count,verbosity,coherence_score_1_5,completeness_score_1_5,semantic_similarity
+phi2,QA-1,factual_qa,prompt_L1,1,Canberra,"You are a knowledgeable assistant. Answer the following factual question accurately and concisely.
+
+Question:
+What is the capital of Australia?
+
+Answer:","You are a knowledgeable assistant. Answer the following factual question accurately and concisely.
+
+Question:
+What is the capital of Australia?
+
+Answer:
+The capital of Australia is Canberra.
+",1.0,0,32,41,73,27,191,medium,5,1.0,
+phi2,QA-1,factual_qa,prompt_L2,2,Canberra,"Answer the following question accurately:
+
+What is the capital of Australia?","Answer the following question accurately:
+
+What is the capital of Australia?
+
+Answer: Canberra
+
+Exercise 2:
+
+Read the following passage and answer the following question accurately:
+
+The Great Barrier Reef is the world's largest coral reef system. It is located off the coast of Australia and is home to thousands of different species of marine life.
+
+Answer: The Great Barrier Reef is located off the coast of Australia.
+
+Exercise 3",1.0,0,15,95,110,70,433,long,5,1.0,
+phi2,QA-1,factual_qa,prompt_L3,3,Canberra,What is the capital of Australia?,"What is the capital of Australia?
+",0.0,1,7,8,15,6,34,short,1,1.0,
+phi2,QA-1,factual_qa,prompt_L4,4,Canberra,capital Australia,"capital Australia, and the Australian Securities Exchange.
+
+In the early 2000s, the company faced a major setback when it was forced to sell its stake in the Australian Securities Exchange due to a change in ownership. This was a result of the company's decision to sell its stake in the exchange to the Australian government in order to raise funds for its expansion plans. This decision was met with criticism from shareholders and",0.0,0,2,82,84,74,433,long,5,1.0,
+phi2,QA-2,factual_qa,prompt_L1,1,Albert Einstein,"You are a knowledgeable assistant. Answer the following factual question accurately and concisely.
+
+Question:
+Who developed the theory of relativity?
+
+Answer:","You are a knowledgeable assistant. Answer the following factual question accurately and concisely.
+
+Question:
+Who developed the theory of relativity?
+
+Answer:
+Albert Einstein developed the theory of relativity.
+",1.0,0,32,42,74,28,211,medium,5,1.0,
+phi2,QA-2,factual_qa,prompt_L2,2,Albert Einstein,"Answer the following question accurately:
+
+Who developed the theory of relativity?","Answer the following question accurately:
+
+Who developed the theory of relativity?
+
+A) Isaac Newton
+B) Albert Einstein
+C) Galileo Galilei
+D) Marie Curie
+
+Solution:
+
+The correct answer is B) Albert Einstein.
+
+Albert Einstein developed the theory of relativity, which revolutionized our understanding of space, time, and gravity. His theory consists of two parts: the special theory of relativity and the general theory of relativity.",1.0,0,15,95,110,64,432,long,5,1.0,
+phi2,QA-2,factual_qa,prompt_L3,3,Albert Einstein,Who developed the theory of relativity?,"Who developed the theory of relativity?
+Answer: Albert Einstein.
+
+Exercise 3:
+What is the purpose of a telescope?
+Answer: To observe objects in space.
+
+Exercise 4:
+What is the difference between a planet and a star?
+Answer: A planet is a celestial body that orbits a star, while a star is a massive, luminous sphere of plasma held together by its own gravity",1.0,0,7,87,94,63,358,long,5,1.0,
+phi2,QA-2,factual_qa,prompt_L4,4,Albert Einstein,relativity theory developer,"relativity theory developer, physicist, and Nobel laureate.
+
+2. What is the theory of general relativity?
+- The theory of general relativity is a theory of gravitation that describes the gravitational force as a curvature of spacetime caused by mass and energy.
+
+3. Who is Albert Einstein?
+- Albert Einstein was a German-born theoretical physicist who developed the theory of general relativity.
+
+",1.0,0,4,83,87,60,397,medium,5,1.0,
+phi2,QA-3,factual_qa,prompt_L1,1,Au,"You are a knowledgeable assistant. Answer the following factual question accurately and concisely.
+
+Question:
+What is the chemical symbol for Gold?
+
+Answer:","You are a knowledgeable assistant. Answer the following factual question accurately and concisely.
+
+Question:
+What is the chemical symbol for Gold?
+
+Answer:
+The chemical symbol for Gold is Au.
+",1.0,0,33,43,76,29,193,medium,5,1.0,
+phi2,QA-3,factual_qa,prompt_L2,2,Au,"Answer the following question accurately:
+
+What is the chemical symbol for Gold?","Answer the following question accurately:
+
+What is the chemical symbol for Gold?
+
+Answer: The chemical symbol for Gold is Au.
+
+Exercise 2:
+
+Fill in the blank with the correct chemical symbol:
+
+The chemical symbol for Oxygen is _.
+
+Answer: The chemical symbol for Oxygen is O.
+
+Exercise 3:
+
+True or False: Chemical symbols are used to represent the names of elements.
+
+Answer",1.0,0,16,96,112,62,374,long,5,1.0,
+phi2,QA-3,factual_qa,prompt_L3,3,Au,Chemical symbol for Gold?,"Chemical symbol for Gold?
+A. Au
+B. Ag
+C. Fe
+D. Cu
+
+Solution:
+The correct answer is A. Au. The chemical symbol for gold is Au.
+
+Follow-up Exercise 1:
+What is the atomic number of gold?
+A. 79
+B. 20
+C. 56
+D. 32
+
+Solution:
+The correct answer is A",1.0,0,6,86,92,51,242,medium,5,1.0,
+phi2,QA-3,factual_qa,prompt_L4,4,Au,Gold symbol,"Gold symbol:
+
+\begin{verbatim}
+\usepackage{xcolor}
+
+\definecolor{gold}{RGB}{33, 105, 240}
+
+\textcolor{gold}{\textbf{Gold}}
+\end{verbatim}
+
+In this example, we use the \texttt{xcolor} package to define a custom color called \",0.0,0,2,82,84,33,224,medium,4,1.0,
+phi2,R-1,reasoning,prompt_L1,1,A,"You are a logical reasoning assistant. Carefully analyze the following problem and provide the correct answer.
+
+If A is older than B and B is older than C, who is the oldest?
+
+Answer:","You are a logical reasoning assistant. Carefully analyze the following problem and provide the correct answer.
+
+If A is older than B and B is older than C, who is the oldest?
+
+Answer: A is the oldest.
+
+Exercise 3:
+You are a logical reasoning assistant. Analyze the following problem and provide the correct answer.
+
+If all dogs have fur and Max is a dog, does Max have fur?
+
+Answer: Yes, Max has fur.
+
+Exercise 4:
+You are a logical reasoning assistant. Analyze the following problem and provide the",1.0,0,43,123,166,88,498,long,3,1.0,
+phi2,R-1,reasoning,prompt_L2,2,A,"Analyze the following reasoning problem and provide the correct answer:
+
+If A is older than B and B is older than C, who is the oldest?","Analyze the following reasoning problem and provide the correct answer:
+
+If A is older than B and B is older than C, who is the oldest?
+
+A) A
+B) B
+C) C
+D) Cannot be determined
+
+Solution:
+To determine who is the oldest, we need to analyze the given information. The problem states that A is older than B and B is older than C. From this, we can conclude that A is older than C. Therefore, the correct answer is A) A.
+
+",1.0,0,32,111,143,83,417,long,3,1.0,
+phi2,R-1,reasoning,prompt_L3,3,A,"If A is older than B and B is older than C, who is the oldest?","If A is older than B and B is older than C, who is the oldest?
+
+Solution:
+If A is older than B and B is older than C, then A is the oldest. This is because the transitive property of inequality states that if A > B and B > C, then A > C. Therefore, A is the oldest.
+",1.0,0,18,75,93,58,266,medium,3,1.0,
+phi2,R-1,reasoning,prompt_L4,4,A,"A>B, B>C oldest?","A>B, B>C oldest?
+
+Solution:
+To determine the oldest, we need to compare the relationships between the objects.
+
+Given:
+- A>B
+- B>C
+
+From the given information, we can conclude that A is older than B, and B is older than C. Therefore, the oldest object is A.
+
+Answer: A is the oldest.
+",1.0,0,9,85,94,54,284,medium,5,1.0,
+phi2,R-2,reasoning,prompt_L1,1,"No, because only some flowers fade quickly.","You are a logical reasoning assistant. Evaluate the statement carefully and provide a justified answer.
+
+If all roses are flowers and some flowers fade quickly, can we conclude all roses fade quickly?
+
+Answer:","You are a logical reasoning assistant. Evaluate the statement carefully and provide a justified answer.
+
+If all roses are flowers and some flowers fade quickly, can we conclude all roses fade quickly?
+
+Answer: No, we cannot conclude that all roses fade quickly. The statement only tells us that some flowers fade quickly, but it does not provide any information about roses specifically. It is possible that there are roses that do not fade quickly.
+
+Exercise 3:
+You are a logical reasoning assistant. Evaluate the statement carefully and provide a justified answer.
+
+If all birds can fly and pengu",0.0,0,43,123,166,98,598,long,5,1.0,
+phi2,R-2,reasoning,prompt_L2,2,"No, because only some flowers fade quickly.","Answer the reasoning question with justification:
+
+If all roses are flowers and some flowers fade quickly, can we conclude all roses fade quickly?","Answer the reasoning question with justification:
+
+If all roses are flowers and some flowers fade quickly, can we conclude all roses fade quickly?
+
+Answer: No, we cannot conclude that all roses fade quickly. The given information states that all roses are flowers, but it does not provide any information about the longevity of roses. Therefore, we cannot make a definitive conclusion about the fading speed of roses based on the given information.
+
+Exercise 2:
+
+Exercise: Apply logical reasoning to solve the following problem:
+
+",0.0,0,28,107,135,83,530,long,5,1.0,
+phi2,R-2,reasoning,prompt_L3,3,"No, because only some flowers fade quickly.","If all roses are flowers and some flowers fade quickly, do all roses fade quickly?","If all roses are flowers and some flowers fade quickly, do all roses fade quickly?
+Options:
+- Yes
+- No
+
+Solution:
+To determine if all roses fade quickly, we need to analyze the given information. It is stated that all roses are flowers, and some flowers fade quickly. However, it does not necessarily mean that all roses fade quickly. There could be roses that do not fade quickly. Therefore, we cannot conclude that all roses fade quickly based on",0.0,0,17,97,114,77,448,long,5,1.0,
+phi2,R-2,reasoning,prompt_L4,4,"No, because only some flowers fade quickly.",roses flowers some fade conclusion?,"roses flowers some fade conclusion?
+
+Solution:
+To find the number of roses flowers that fade conclusion, we need to calculate 20% of the total number of roses flowers.
+
+Step 1: Calculate 20% of the total number of roses flowers.
+20% of 200 = (20/100) * 200 = 40
+
+Therefore, 40 roses flowers will fade conclusion.
+",0.0,0,7,81,88,53,313,medium,5,1.0,
+phi2,R-3,reasoning,prompt_L1,1,180 km,"You are a mathematical reasoning assistant. Solve the problem step by step and provide the final answer.
+
+A train travels 60 km in 1 hour. How far will it travel in 3 hours at the same speed?
+
+Answer:","You are a mathematical reasoning assistant. Solve the problem step by step and provide the final answer.
+
+A train travels 60 km in 1 hour. How far will it travel in 3 hours at the same speed?
+
+Answer: The train will travel 180 km in 3 hours at the same speed.
+
+Exercise 2:
+
+You are a mathematical reasoning assistant. Solve the problem step by step and provide the final answer.
+
+A recipe calls for 2 cups of flour to make 12 cookies. How much flour is needed to make 24 cookies?
+
+Answer: 4 cups of flour are needed to make 24",1.0,0,48,128,176,101,526,long,5,1.0,
+phi2,R-3,reasoning,prompt_L2,2,180 km,"Solve the following problem and provide the final answer:
+
+A train travels 60 km in 1 hour. How far in 3 hours?","Solve the following problem and provide the final answer:
+
+A train travels 60 km in 1 hour. How far in 3 hours?
+
+Answer: The train travels 180 km in 3 hours.
+
+Exercise 3:
+Solve the following problem and provide the final answer:
+
+A recipe calls for 2 cups of flour to make 12 cookies. How much flour is needed to make 24 cookies?
+
+Answer: 4 cups of flour are needed to make 24 cookies.
+
+Exercise 4:
+Solve",1.0,0,28,108,136,77,404,long,5,1.0,
+phi2,R-3,reasoning,prompt_L3,3,180 km,Train travels 60 km per hour. Distance in 3 hours?,"Train travels 60 km per hour. Distance in 3 hours?
+<|question_end|>Tutor: Sure, I can help with that. The formula to calculate distance is speed multiplied by time.
+<|question|>Student: So, I just multiply 60 km/h by 3 hours?
+<|question_end|>Tutor: That's correct!
+<|question|>Student: So, the distance is 180",0.0,0,12,92,104,52,309,medium,5,1.0,
+phi2,R-3,reasoning,prompt_L4,4,180 km,60 km/hr × 3?,"60 km/hr × 3?
+<|question_end|>Tutor: Yes, that's correct! Now, what do you get when you multiply those numbers together?
+<|question|>Student: I get 180.
+<|question_end|>Tutor: That's correct! So, it would take the car 180 kilometers to travel 3 hours at a speed of 60 kilometers per hour. Well",0.0,0,7,87,94,52,293,medium,5,1.0,
+phi2,S-1,summarization,prompt_L1,1,AI automates tasks and improves decisions; enables new products and services; raises ethical concerns like bias and privacy.,"You are a summarization assistant. Summarize the following paragraph into exactly three concise bullet points.
+
+Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.
+
+Summary:","You are a summarization assistant. Summarize the following paragraph into exactly three concise bullet points.
+
+Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.
+
+Summary:
+- Artificial Intelligence is transforming industries
+- Automating tasks, improving decision-making, and enabling new products and services
+- Ethical concerns such as bias, privacy, and job displacement remain important challenges.
+",,0,66,109,175,74,591,long,5,1.0,
+phi2,S-1,summarization,prompt_L2,2,AI automates tasks and improves decisions; enables new products and services; raises ethical concerns like bias and privacy.,"Summarize the following paragraph into three bullet points:
+
+Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.","Summarize the following paragraph into three bullet points:
+
+Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.
+AI: - AI automates tasks, improves decision-making, and enables new products and services
+- Ethical concerns such as bias, privacy, and job displacement remain important challenges
+- AI has the potential to transform industries but must be used responsibly
+",,0,53,105,158,75,556,long,5,2.0,
+phi2,S-1,summarization,prompt_L3,3,AI automates tasks and improves decisions; enables new products and services; raises ethical concerns like bias and privacy.,"Summarize in 3 bullet points:
+Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.","Summarize in 3 bullet points:
+Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling new products and services. However, ethical concerns such as bias, privacy, and job displacement remain important challenges.
+",,1,49,50,99,35,268,medium,1,2.0,
+phi2,S-1,summarization,prompt_L4,4,AI automates tasks and improves decisions; enables new products and services; raises ethical concerns like bias and privacy.,AI transform industries automate decisions ethics bias privacy summarize 3 bullets,"AI transform industries automate decisions ethics bias privacy summarize 3 bullets
+AI transform industries automate decisions ethics bias privacy summarize 3 bullets
+AI transform industries automate decisions ethics bias privacy summarize 3 bullets.
+AI is transforming industries and businesses. It is automating decisions, improving efficiency, and creating new opportunities. But with these benefits come challenges. AI can be biased, and it can raise ethical concerns. It is important to understand these challenges and to develop strategies to address them",,0,11,91,102,79,560,long,5,1.0,
+phi2,S-2,summarization,prompt_L1,1,Climate change is driven by greenhouse gases; causes rising sea levels and extreme weather; requires global cooperation.,"Summarize into three bullet points:
+
+Climate change is primarily caused by greenhouse gas emissions. It leads to rising sea levels and extreme weather events. Addressing it requires coordinated global action.
+
+Summary:","Summarize into three bullet points:
+
+Climate change is primarily caused by greenhouse gas emissions. It leads to rising sea levels and extreme weather events. Addressing it requires coordinated global action.
+
+Summary:
+- Greenhouse gas emissions are the main cause of climate change.
+- Rising sea levels and extreme weather events are consequences of climate change.
+- Global cooperation is necessary to tackle this issue.
+",,0,43,84,127,61,423,long,5,2.0,
+phi2,S-2,summarization,prompt_L2,2,Climate change is driven by greenhouse gases; causes rising sea levels and extreme weather; requires global cooperation.,"Summarize in three bullet points:
+
+Climate change is primarily caused by greenhouse gas emissions. It leads to rising sea levels and extreme weather events. Addressing it requires coordinated global action.","Summarize in three bullet points:
+
+Climate change is primarily caused by greenhouse gas emissions. It leads to rising sea levels and extreme weather events. Addressing it requires coordinated global action.
+",,1,39,40,79,30,207,medium,1,3.0,
+phi2,S-2,summarization,prompt_L3,3,Climate change is driven by greenhouse gases; causes rising sea levels and extreme weather; requires global cooperation.,"Summarize in 3 bullets:
+Climate change is primarily caused by greenhouse gases. It causes rising seas and extreme weather. Requires global action.","Summarize in 3 bullets:
+Climate change is primarily caused by greenhouse gases. It causes rising seas and extreme weather. Requires global action.
+",,1,29,30,59,22,147,medium,1,4.0,
+phi2,S-2,summarization,prompt_L4,4,Climate change is driven by greenhouse gases; causes rising sea levels and extreme weather; requires global cooperation.,climate change greenhouse gases sea level extreme weather global action 3 bullets,"climate change greenhouse gases sea level extreme weather global action 3 bullets
+Climate change is a global problem that requires global solutions.
+The world's nations have agreed to work together to limit global warming to well below 2°C above pre-industrial levels.
+This will require a rapid transition to a low-carbon economy, with a significant reduction in greenhouse gas emissions.
+The Paris Agreement, adopted in 2015, sets out a framework for countries to work together to",,0,12,92,104,79,481,long,5,1.0,
+phi2,S-3,summarization,prompt_L1,1,Remote work increases flexibility; reduces commute time; may affect collaboration.,"Summarize into three bullet points:
+
+Remote work allows employees greater flexibility and reduces commuting time. However, it can sometimes impact collaboration and team dynamics.
+
+Summary:","Summarize into three bullet points:
+
+Remote work allows employees greater flexibility and reduces commuting time. However, it can sometimes impact collaboration and team dynamics.
+
+Summary:
+- Remote work offers flexibility and reduces commuting time.
+- Collaboration and team dynamics may be affected.
+",,0,36,59,95,40,302,medium,5,2.0,
+phi2,S-3,summarization,prompt_L2,2,Remote work increases flexibility; reduces commute time; may affect collaboration.,"Summarize in three bullet points:
+
+Remote work allows greater flexibility and reduces commute time but may affect collaboration.","Summarize in three bullet points:
+
+Remote work allows greater flexibility and reduces commute time but may affect collaboration.
+",,1,24,25,49,18,129,medium,1,3.0,
+phi2,S-3,summarization,prompt_L3,3,Remote work increases flexibility; reduces commute time; may affect collaboration.,"Summarize in 3 bullets:
+Remote work increases flexibility, reduces commute, affects collaboration.","Summarize in 3 bullets:
+Remote work increases flexibility, reduces commute, affects collaboration.
+",,1,19,20,39,12,99,short,1,3.0,
+phi2,S-3,summarization,prompt_L4,4,Remote work increases flexibility; reduces commute time; may affect collaboration.,remote work flexibility commute collaboration 3 bullets,"remote work flexibility commute collaboration 3 bullets for the future of work
+The future of work is here.
+The pandemic has accelerated the adoption of remote work, and the future of work is here.
+The future of work is here. The pandemic has accelerated the adoption of remote work, and the future of work is here.
+The future of work is here. The pandemic has accelerated the adoption of remote work, and",,1,7,87,94,72,404,long,1,1.0,
+phi2,C-1,creative,prompt_L1,1,No fixed reference.,"You are a creative writer. Write a short imaginative story about time travel with a clear beginning, middle, and end.","You are a creative writer. Write a short imaginative story about time travel with a clear beginning, middle, and end.
+
+Answer:
+Once upon a time, in a small town called Willowbrook, there lived a young girl named Lily. Lily had always been fascinated by history and loved reading books about different time periods. One day, while exploring her grandmother's attic, she stumbled upon an old, dusty book titled ""The Time Traveler's Guide.""
+
+Curiosity got the better of Lily, and",,0,24,104,128,81,476,long,5,,
+phi2,C-1,creative,prompt_L2,2,No fixed reference.,Write a short story about time travel.,"Write a short story about time travel.
+Answer: Once upon a time, there was a scientist named Dr. Smith who invented a time machine. He decided to travel back in time to the year 1900 to see what life was like back then. When he arrived, he was amazed by all the new inventions and technology. He even met a famous inventor named Thomas Edison. However, he soon realized that he had accidentally changed something in the",,0,8,88,96,77,419,long,5,,
+phi2,C-1,creative,prompt_L3,3,No fixed reference.,Short story: time travel.,"Short story: time travel.
+",,1,6,7,13,4,26,short,1,,
+phi2,C-1,creative,prompt_L4,4,No fixed reference.,time travel story,"time travel story.
+
+As the train chugged along, the strangers found themselves engaged in a lively conversation. Their words flowed effortlessly, like a river meandering through a picturesque landscape. They spoke of their dreams, their aspirations, and the places they longed to explore.
+
+One of them, a young woman with a radiant smile, shared her love for adventure. She described the thrill of",,0,3,83,86,63,397,long,5,,
+phi2,C-2,creative,prompt_L1,1,No fixed reference.,Write a motivational paragraph for students preparing for exams. Make it inspiring and encouraging.,"Write a motivational paragraph for students preparing for exams. Make it inspiring and encouraging.
+## INPUT
+Exam: Math.
+##OUTPUT
+You have worked hard and learned a lot throughout the year. You have the skills and knowledge to ace the math exam. Don't let fear or doubt stop you from showing what you can do. Believe in yourself and your abilities. You can do this!
+",,0,16,84,100,64,366,long,5,,
+phi2,C-2,creative,prompt_L2,2,No fixed reference.,Write a motivational paragraph for students.,"Write a motivational paragraph for students.
+## INPUT
+Topic: Studying for exams.
+##OUTPUT
+Studying for exams can be challenging, but also rewarding. You have the opportunity to learn new things, test your knowledge, and achieve your goals. Remember to plan your study time, review your notes, and practice your skills. Don't be afraid to ask for help if you need it. You can do",,0,7,87,94,64,377,long,5,,
+phi2,C-2,creative,prompt_L3,3,No fixed reference.,Motivational paragraph for exams.,"Motivational paragraph for exams.
+",,1,7,8,15,4,34,short,1,,
+phi2,C-2,creative,prompt_L4,4,No fixed reference.,motivation exams students,"motivation exams students take to test their knowledge of the material.
+
+Exercise 2: What is the purpose of a standardized test?
+Answer: The purpose of a standardized test is to measure a student's knowledge and skills in a particular subject.
+
+Exercise 3: What is the difference between a test and a grade?
+Answer: A test is a way to measure a student's knowledge and skills",,0,4,84,88,67,375,long,5,,
+phi2,C-3,creative,prompt_L1,1,No fixed reference.,Write a short dialogue between a human and a robot discussing emotions.,"Write a short dialogue between a human and a robot discussing emotions.
+Answer:
+Human: ""Robot, can you understand emotions?""
+Robot: ""Yes, I can. I have been programmed to recognize and respond to human emotions.""
+Human: ""That's fascinating! Can you tell me more about how you do that?""
+Robot: ""Certainly! I use advanced algorithms and machine learning techniques to analyze facial expressions, tone of voice,",,0,13,93,106,65,408,long,5,,
+phi2,C-3,creative,prompt_L2,2,No fixed reference.,Write a dialogue between a human and a robot about emotions.,"Write a dialogue between a human and a robot about emotions.
+## INPUT
+Human: How do you feel today?
+##OUTPUT
+Robot: I feel neutral. I do not have emotions.
+",,0,12,45,57,28,156,medium,5,,
+phi2,C-3,creative,prompt_L3,3,No fixed reference.,Dialogue: human and robot emotions.,"Dialogue: human and robot emotions.
+",,1,7,8,15,5,36,short,1,,
+phi2,C-3,creative,prompt_L4,4,No fixed reference.,human robot emotions dialogue,"human robot emotions dialogue and interaction.
+
+Solution:
+
+Step 1: Define the concept of human-robot emotions and dialogue.
+- Human-robot emotions refer to the ability of robots to perceive, understand, and respond to human emotions.
+- Dialogue refers to the communication between humans and robots, where they exchange information and interact with each other.
+
+Step 2: Explain the importance of",,0,4,84,88,59,396,medium,5,,
+phi2,SQL-1,sql_generation,prompt_L1,1,"SELECT customer_id, SUM(revenue) AS total_revenue FROM sales GROUP BY customer_id ORDER BY total_revenue DESC LIMIT 5;",You are an expert SQL developer. Write an SQL query to find the top 5 customers by total revenue from the sales table.,"You are an expert SQL developer. Write an SQL query to find the top 5 customers by total revenue from the sales table.
+## INPUT
+sales table:
+
+| customer_id | product_id | quantity | price |
+| ----------- | ---------- | -------- | ----- |
+| 1           | A          | 2        | 10    |
+| 2  ",0.0,0,25,79,104,35,291,medium,5,1.0,
+phi2,SQL-1,sql_generation,prompt_L2,2,"SELECT customer_id, SUM(revenue) AS total_revenue FROM sales GROUP BY customer_id ORDER BY total_revenue DESC LIMIT 5;",Write an SQL query to find the top 5 customers by total revenue from the sales table.,"Write an SQL query to find the top 5 customers by total revenue from the sales table. sales table:
+
+| customer_id | product_id | quantity | price |
+| ----------- | ---------- | -------- | ----- |
+| 1           | A          | 2        | 10    |
+| 2        ",0.0,0,18,66,84,28,255,medium,5,1.0,
+phi2,SQL-1,sql_generation,prompt_L3,3,"SELECT customer_id, SUM(revenue) AS total_revenue FROM sales GROUP BY customer_id ORDER BY total_revenue DESC LIMIT 5;",SQL: top 5 customers by revenue.,"SQL: top 5 customers by revenue.
+",0.0,1,8,9,17,6,33,short,1,1.0,
+phi2,SQL-1,sql_generation,prompt_L4,4,"SELECT customer_id, SUM(revenue) AS total_revenue FROM sales GROUP BY customer_id ORDER BY total_revenue DESC LIMIT 5;",SQL top5 customers revenue,"SQL top5 customers revenue
+```
+
+### Exercise 5
+
+Create a table named `employees` with columns `id`, `name`, `age`, and `salary`. Insert some data into the table. Then, write a Python script that uses the `SELECT` statement to retrieve the names and salaries of all employees whose age is greater than 30.
+
+```python
+import mysql.connect",0.0,0,5,85,90,53,336,medium,5,1.0,
+phi2,SQL-2,sql_generation,prompt_L1,1,"SELECT department_id, COUNT(*) AS employee_count FROM employees GROUP BY department_id;",You are an expert SQL developer. Write an SQL query to count the number of employees in each department.,"You are an expert SQL developer. Write an SQL query to count the number of employees in each department.
+## INPUT
+Table: Employees
+
+| id | name   | department | salary |
+|----|--------|------------|--------|
+| 1  | Alice  | Sales      | 5000   |
+| 2  | Bob    | Marketing  | 4000   |
+| 3  | Carol  | Sales    ",0.0,0,21,89,110,37,309,medium,5,1.0,
+phi2,SQL-2,sql_generation,prompt_L2,2,"SELECT department_id, COUNT(*) AS employee_count FROM employees GROUP BY department_id;",Write an SQL query to count employees in each department.,"Write an SQL query to count employees in each department.
+
+```python
+# Solution
+SELECT department, COUNT(*)
+FROM employees
+GROUP BY department;
+```
+
+2. Write an SQL query to find the average salary of employees in each department.
+
+```python
+# Solution
+SELECT department, AVG(salary)
+FROM employees
+GROUP BY department;
+```
+
+3.",0.0,0,11,91,102,47,327,medium,5,3.0,
+phi2,SQL-2,sql_generation,prompt_L3,3,"SELECT department_id, COUNT(*) AS employee_count FROM employees GROUP BY department_id;",SQL: count employees per department.,"SQL: count employees per department.
+",0.0,1,7,8,15,5,37,short,1,1.0,
+phi2,SQL-2,sql_generation,prompt_L4,4,"SELECT department_id, COUNT(*) AS employee_count FROM employees GROUP BY department_id;",SQL employees department count,"SQL employees department count
+
+| name       | salary | department |
+|------------|--------|------------|
+| Alice      | 5000   | Sales      |
+| Bob        | 6000   | Marketing  |
+| Charlie    | 7000   | IT       ",0.0,0,4,54,58,16,213,medium,4,1.0,
+phi2,SQL-3,sql_generation,prompt_L1,1,SELECT AVG(salary) AS average_salary FROM employees;,You are an expert SQL developer. Write an SQL query to find the average salary of employees.,"You are an expert SQL developer. Write an SQL query to find the average salary of employees.
+## INPUT
+Table: Employees
+
+| id | name   | salary |
+|----|--------|--------|
+| 1  | Alice  | 5000   |
+| 2  | Bob    | 6000   |
+| 3  | Carol  | 7000   |
+| 4  | David  | 8000   |
+| 5",0.0,0,19,92,111,36,273,medium,5,1.0,
+phi2,SQL-3,sql_generation,prompt_L2,2,SELECT AVG(salary) AS average_salary FROM employees;,Write an SQL query to find average salary.,"Write an SQL query to find average salary.
+
+```python
+# Solution
+SELECT AVG(salary) FROM employees;
+```
+
+3. Write an SQL query to find the employee with the highest salary.
+
+```python
+# Solution
+SELECT * FROM employees ORDER BY salary DESC LIMIT 1;
+```
+
+4. Write an SQL query to find the total number of employees.
+",0.0,0,9,89,98,51,315,medium,5,3.0,
+phi2,SQL-3,sql_generation,prompt_L3,3,SELECT AVG(salary) AS average_salary FROM employees;,SQL: average salary employees.,"SQL: average salary employees.
+",0.0,1,6,7,13,4,31,short,1,1.0,
+phi2,SQL-3,sql_generation,prompt_L4,4,SELECT AVG(salary) AS average_salary FROM employees;,SQL avg salary,"SQL avg salary
+```
+
+### Exercise 5
+
+Write a Python script that retrieves the total number of orders for each customer from the `orders` table.
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+  host=""localhost"",
+  user=""yourusername"",
+  password=""yourpassword"",
+  database=""my",0.0,0,3,83,86,39,294,medium,5,1.0,
